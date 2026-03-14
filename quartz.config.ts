@@ -16,8 +16,8 @@ const config: QuartzConfig = {
       provider: "plausible",
     },
     locale: "en-US",
-    baseUrl: "quartz.jzhao.xyz",
-    ignorePatterns: ["private", "templates", ".obsidian"],
+    baseUrl: "zao4nik.github.io/quartz",
+    ignorePatterns: [".obsidian", "templates", "*.canvas"],
     defaultDateType: "modified",
     theme: {
       fontOrigin: "googleFonts",
